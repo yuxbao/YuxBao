@@ -3,25 +3,13 @@
 I'm pursuing an MSc in Computer Science at HKU and exploring full-stack development, AI agents, and UI/UX.
 
 <p>
-  <a href="https://www.yux-bao.icu/">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" 
-                srcset="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-ffbde6?style=flat&amp;logo=vercel&amp;logoColor=white&amp;labelColor=363a4f&amp;color=f5c2e7" />
-        <source media="(prefers-color-scheme: light)" 
-                srcset="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-fff0f6?style=flat&amp;logo=vercel&amp;logoColor=black&amp;labelColor=f2f2f2&amp;color=ffbde6" />
-        <img alt="Blog" src="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-ffbde6?style=flat&amp;logo=vercel&amp;logoColor=white&amp;labelColor=363a4f&amp;color=f5c2e7" />
-      </picture>
-  </a>
+  <a href="https://www.yux-bao.icu/"><picture><source media="(prefers-color-scheme: dark)" 
+                srcset="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-ffbde6?style=flat&amp;logo=vercel&amp;logoColor=white&amp;labelColor=363a4f&amp;color=f5c2e7" /><source media="(prefers-color-scheme: light)" 
+                srcset="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-fff0f6?style=flat&amp;logo=vercel&amp;logoColor=black&amp;labelColor=f2f2f2&amp;color=ffbde6" /><img alt="Blog" src="https://img.shields.io/badge/Blog-%F0%9F%8C%B8%20yux--bao.icu-ffbde6?style=flat&amp;logo=vercel&amp;logoColor=white&amp;labelColor=363a4f&amp;color=f5c2e7" /></picture></a>
   &nbsp;
-  <a href="mailto:i@yux-bao.icu">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" 
-                srcset="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-8bd5ca?style=flat&amp;logo=gmail&amp;logoColor=white&amp;labelColor=363a4f&amp;color=8bd5ca" />
-        <source media="(prefers-color-scheme: light)" 
-                srcset="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-eafaf7?style=flat&amp;logo=gmail&amp;logoColor=black&amp;labelColor=f2f2f2&amp;color=a6e3d4" />
-        <img alt="Email" src="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-8bd5ca?style=flat&amp;logo=gmail&amp;logoColor=white&amp;labelColor=363a4f&amp;color=8bd5ca" />
-      </picture>
-  </a>
+  <a href="mailto:i@yux-bao.icu"><picture><source media="(prefers-color-scheme: dark)" 
+                srcset="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-8bd5ca?style=flat&amp;logo=gmail&amp;logoColor=white&amp;labelColor=363a4f&amp;color=8bd5ca" /><source media="(prefers-color-scheme: light)" 
+                srcset="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-eafaf7?style=flat&amp;logo=gmail&amp;logoColor=black&amp;labelColor=f2f2f2&amp;color=a6e3d4" /><img alt="Email" src="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-8bd5ca?style=flat&amp;logo=gmail&amp;logoColor=white&amp;labelColor=363a4f&amp;color=8bd5ca" /></picture></a>
 </p>
 
 <a href="https://ghfind.com/u/yuxbao?ref=badge">
