@@ -12,12 +12,7 @@ I'm pursuing an MSc in Computer Science at HKU and exploring full-stack developm
                 srcset="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-eafaf7?style=flat&amp;logo=gmail&amp;logoColor=black&amp;labelColor=f2f2f2&amp;color=a6e3d4" /><img alt="Email" src="https://img.shields.io/badge/Mail-%F0%9F%8C%80%20i@yux--bao.icu-8bd5ca?style=flat&amp;logo=gmail&amp;logoColor=white&amp;labelColor=363a4f&amp;color=8bd5ca" /></picture></a>
 </p>
 
-<a href="https://ghfind.com/u/yuxbao?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/yuxbao?theme=dark&amp;lang=zh" />
-    <img src="https://ghfind.com/api/card/mini/yuxbao?theme=light&amp;lang=zh" alt="GitHub Roast 评分卡" width="440" />
-  </picture>
-</a>
+<a href="https://ghfind.com/u/yuxbao?ref=badge"><img src="https://ghfind.com/api/card/yuxbao?theme=light&variant=pr" alt="GitHub Roast" width="600" /></a>
 
 ## Tech stack
 
